@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oficina Mecânica Pazini</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 0;
+        }
+        h1, h2, h3 {
+            font-family: 'Orbitron', sans-serif;
+            color: #ffffff;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+            border: 1px solid #333;
+            border-radius: 10px;
+            background-color: #0a0a0a;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        }
+        .hero {
+            background-color: #0a0a0a;
+            padding: 40px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        .diferenciais {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .diferencial {
+            background-color: #0a0a0a;
+            padding: 20px;
+            border: 1px solid #333;
+            margin: 20px;
+            width: calc(33.33% - 20px);
+            backdrop-filter: blur(10px);
+        }
+        .diferencial h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .mapa {
+            text-align: center;
+            margin: 40px;
+        }
+        .mapa iframe {
+            border: 1px solid #333;
+            border-radius: 10px;
+            width: 100%;
+            height: 400px;
+        }
+        .contato {
+            background-color: #0a0a0a;
+            padding: 20px;
+            border: 1px solid #333;
+            margin: 20px;
+            text-align: center;
+        }
+        .contato h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .footer {
+            background-color: #0a0a0a;
+            padding: 10px;
+            text-align: center;
+            color: #64748b;
+        }
+        @media (max-width: 768px) {
+            .diferencial {
+                width: calc(50% - 20px);
+            }
+        }
+        @media (max-width: 480px) {
+            .diferencial {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <h1>Oficina Mecânica Pazini</h1>
+            <p>Mecânica em geral flex e diesel “carro, van, caminhonete” e socorro mecânico</p>
+        </div>
+        <div class="diferenciais">
+            <div class="diferencial">
+                <h2>Precisão</h2>
+                <p>Nossa equipe é treinada para garantir a precisão em todos os serviços.</p>
+            </div>
+            <div class="diferencial">
+                <h2>Equipamentos Modernos</h2>
+                <p>Utilizamos os mais modernos equipamentos para garantir a qualidade dos serviços.</p>
+            </div>
+            <div class="diferencial">
+                <h2>Pontualidade</h2>
+                <p>Nossa equipe está comprometida em entregar os serviços no prazo estabelecido.</p>
+            </div>
+        </div>
+        <div class="mapa">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.4194194194195!2d-46.944111684999996!3d-22.372111784999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c8c4f4c4c4c4c4%3A0xc4c4c4c4c4c4c4c4!2sMogi%20Gua%C3%A7u!5e0!3m2!1spt-BR!2sbr!4v1643723343343!5m2!1spt-BR!2sbr" width="600" height="450" frameborder="0" style="border:1px solid #333;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+        <div class="contato">
+            <h2>Contato</h2>
+            <p>Telefone: (19) 9XXXX-XXXX</p>
+            <p>Endereço: Mogi Guaçu</p>
+        </div>
+        <div class="footer">
+            <p>Arquitetura Digital por XTAL Group - Soluções Forenses Industriais</p>
+        </div>
+    </div>
+</body>
+</html>
